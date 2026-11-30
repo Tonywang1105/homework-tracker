@@ -112,6 +112,8 @@ h2 {
 
 .tagline {
   margin: 4px 0 0;
+  /* Wraps onto a second line rather than pushing Sign in and the language buttons below the title on a laptop. */
+  max-width: 25rem;
   color: var(--muted);
 }
 

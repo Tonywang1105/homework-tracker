@@ -176,3 +176,10 @@ textarea {
 .lesson-hint[hidden] {
   display: none;
 }
+
+/* "More options: type, where…": the optional extras fold behind it, so the form fits on a screen. */
+.more-options-toggle {
+  align-self: flex-start;
+  margin: 0 0 12px;
+  text-align: left;
+}

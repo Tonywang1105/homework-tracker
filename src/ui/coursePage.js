@@ -1,16 +1,16 @@
 // Course pages: clicking a course tag shows the List for that course (the Course filter) with the course's links
 // above it, such as Canvas, PrairieLearn and Gradescope. Links are saved in this browser and synced when signed in.
 
-import { linksFor, parseSavedLinks, validateLink } from "../courseLinks.js?v=5916cd6b";
-import { formatNumber, t } from "../i18n.js?v=5916cd6b";
-import { courseProgress } from "../progress.js?v=5916cd6b";
-import { render } from "../main.js?v=5916cd6b";
-import { syncCourseLinks } from "./account.js?v=5916cd6b";
-import { elements, makeButton } from "./dom.js?v=5916cd6b";
-import { handleFilterChange } from "./list.js?v=5916cd6b";
-import { setView } from "./settings.js?v=5916cd6b";
-import { loadText, saveChoice, state } from "./store.js?v=5916cd6b";
-import { showToast } from "./toast.js?v=5916cd6b";
+import { linksFor, parseSavedLinks, validateLink } from "../courseLinks.js?v=6dd264b0";
+import { formatNumber, t } from "../i18n.js?v=6dd264b0";
+import { courseProgress } from "../progress.js?v=6dd264b0";
+import { render } from "../main.js?v=6dd264b0";
+import { syncCourseLinks } from "./account.js?v=6dd264b0";
+import { elements, makeButton } from "./dom.js?v=6dd264b0";
+import { handleFilterChange } from "./list.js?v=6dd264b0";
+import { setView } from "./settings.js?v=6dd264b0";
+import { loadText, saveChoice, state } from "./store.js?v=6dd264b0";
+import { showToast } from "./toast.js?v=6dd264b0";
 
 const COURSE_LINKS_KEY = "homework-tracker.courseLinks";
 

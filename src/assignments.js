@@ -1,7 +1,7 @@
 // Pure logic for assignments: no DOM and no storage, so it can be unit-tested with Node.
 
-import { formatNumber, t, tCount } from "./i18n.js?v=5916cd6b";
-import { withTimerStopped } from "./timer.js?v=5916cd6b";
+import { formatNumber, t, tCount } from "./i18n.js?v=6dd264b0";
+import { withTimerStopped } from "./timer.js?v=6dd264b0";
 
 // Sizes, most important first: ties in due time and busy calendar days follow this order.
 export const PRIORITIES = ["big", "regular", "small"];
@@ -48,6 +48,15 @@ export function assignmentPlatform(assignment) {
 }
 
 /** The assignment's type; ones saved before types existed get one guessed from their title. */
+/**
+ * Whether an assignment uses any of the form's More options (a type other than the title's guess, where it's done, an
+ * estimate, a weight, a repeat or steps), so Edit and Copy open them instead of hiding something it has.
+ */
+export function usesMoreOptions(assignment) {
+  const typeChosen = Boolean(assignment.type) && assignment.type !== guessType(assignment.title);
+  return typeChosen || Boolean(assignment.platform) || Boolean(assignment.hours) || Boolean(assignment.weight) || Boolean(assignment.seriesId) || (assignment.steps?.length ?? 0) > 0;
+}
+
 export function assignmentType(assignment) {
   return assignment.type ?? guessType(assignment.title);
 }

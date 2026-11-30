@@ -14,7 +14,11 @@ const PHRASES = {
   "skip.to_list": ["Skip to To do list", "跳到待办列表", "Saltar a la lista de pendientes"],
 
   // Header
-  "header.tagline": ["Everything due, soonest first, with your own notes.", "所有待办，按截止时间排序，附上你自己的笔记。", "Todo lo pendiente, lo más próximo primero, con tus propias notas."],
+  "header.tagline": [
+    "Everything due, soonest first, so big work never gets buried under small reminders, with your own notes.",
+    "所有待办按截止时间排序，大作业不会被小提醒淹没，还能附上你自己的笔记。",
+    "Todo lo pendiente, lo más próximo primero, sin que los trabajos grandes se pierdan entre recordatorios pequeños, con tus propias notas.",
+  ],
   "account.sign_in": ["Sign in to sync", "登录以同步", "Inicia sesión para sincronizar"],
   "account.hint": [
     "Same list on your laptop and phone. Without it, your list stays in this browser.",
@@ -94,6 +98,8 @@ const PHRASES = {
     "例如：特征值（下一行写下一个主题）",
     "p. ej., Autovalores (y el siguiente tema en la línea siguiente)",
   ],
+  "form.more_options": ["More options: type, where, time needed, worth, repeat, steps", "更多选项：类型、平台、所需时间、占比、重复、步骤", "Más opciones: tipo, dónde, tiempo, peso, repetir, pasos"],
+  "form.fewer_options": ["Fewer options", "收起选项", "Menos opciones"],
   "form.notes": ["Notes", "备注", "Notas"],
   "form.notes_ph": ["Slides to review, hints, links…", "要复习的幻灯片、提示、链接……", "Diapositivas que repasar, pistas, enlaces…"],
   "form.submit_add": ["Add assignment", "添加作业", "Añadir tarea"],

@@ -1,7 +1,7 @@
 {
   "name": "Homework Tracker",
   "short_name": "Homework",
-  "description": "Everything due, soonest first, with your own notes.",
+  "description": "Everything due, soonest first, so big work never gets buried under small reminders, with your own notes.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -2,18 +2,18 @@
 // phone show the same assignments. Signed out, the app works as before, with the list saved on this device only.
 // Firebase is downloaded only when someone signs in, so people who never sign in don't load it at all.
 
-import { joinLinks, linkChanges, visibleLinks } from "../courseLinks.js?v=5916cd6b";
-import { firebaseConfig } from "../firebase-config.js?v=5916cd6b";
-import { t } from "../i18n.js?v=5916cd6b";
-import { render } from "../main.js?v=5916cd6b";
-import { saveAssignments } from "../storage.js?v=5916cd6b";
-import { completeAssignments, fieldChanges, fromRemote, listChanges, mergeLists, mergeWithLastSynced, signInPlan, syncRecord, toRemote } from "../sync.js?v=5916cd6b";
-import { settleFinishedTimer } from "../timer.js?v=5916cd6b";
-import { splitDeleted } from "../trash.js?v=5916cd6b";
-import { applyCourseLinks } from "./coursePage.js?v=5916cd6b";
-import { countAssignments, elements } from "./dom.js?v=5916cd6b";
-import { loadText, removeChoice, saveChoice, state, updateDeleted } from "./store.js?v=5916cd6b";
-import { showToast } from "./toast.js?v=5916cd6b";
+import { joinLinks, linkChanges, visibleLinks } from "../courseLinks.js?v=6dd264b0";
+import { firebaseConfig } from "../firebase-config.js?v=6dd264b0";
+import { t } from "../i18n.js?v=6dd264b0";
+import { render } from "../main.js?v=6dd264b0";
+import { saveAssignments } from "../storage.js?v=6dd264b0";
+import { completeAssignments, fieldChanges, fromRemote, listChanges, mergeLists, mergeWithLastSynced, signInPlan, syncRecord, toRemote } from "../sync.js?v=6dd264b0";
+import { settleFinishedTimer } from "../timer.js?v=6dd264b0";
+import { splitDeleted } from "../trash.js?v=6dd264b0";
+import { applyCourseLinks } from "./coursePage.js?v=6dd264b0";
+import { countAssignments, elements } from "./dom.js?v=6dd264b0";
+import { loadText, removeChoice, saveChoice, state, updateDeleted } from "./store.js?v=6dd264b0";
+import { showToast } from "./toast.js?v=6dd264b0";
 
 const FIREBASE_URL = "https://www.gstatic.com/firebasejs/12.4.0";
 // Set only by npm run test:sync, to run against Firebase's local emulators instead of the real project (see

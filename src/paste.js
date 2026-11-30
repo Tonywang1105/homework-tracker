@@ -1,7 +1,7 @@
 // What the pasted imports (PrairieLearn, Gradescope) share: recognizing the same assignment on a later paste,
 // working out what a paste would add or update, and the year of a date shown without one. No DOM; unit-tested.
 
-import { toDateKey } from "./calendar.js?v=5916cd6b";
+import { toDateKey } from "./calendar.js?v=6dd264b0";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 

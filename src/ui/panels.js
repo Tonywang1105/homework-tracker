@@ -1,6 +1,6 @@
 // The panels under the To do list: Canvas import (and its reminder), backup and restore, calendar export, and example assignments.
 
-import { backupFileName, createBackup, readBackup } from "../backup.js?v=5916cd6b";
+import { backupFileName, createBackup, readBackup } from "../backup.js?v=6dd264b0";
 import {
   importReminder,
   isIcsCalendar,
@@ -8,16 +8,16 @@ import {
   mergeCanvasAssignments,
   readCanvasAssignments,
   snoozeUntil,
-} from "../canvas.js?v=5916cd6b";
-import { exampleAssignments, removeExamples } from "../examples.js?v=5916cd6b";
-import { calendarFile, calendarFileName, upcomingForExport } from "../export.js?v=5916cd6b";
-import { t } from "../i18n.js?v=5916cd6b";
-import { deletedCanvasUids } from "../trash.js?v=5916cd6b";
-import { render } from "../main.js?v=5916cd6b";
-import { currentMovedDates, restoreMovedDates, showMovedDates } from "./canvasMovedBanner.js?v=5916cd6b";
-import { countAssignments, downloadFile, elements } from "./dom.js?v=5916cd6b";
-import { loadText, removeChoice, saveChoice, state, updateAssignments } from "./store.js?v=5916cd6b";
-import { showToast } from "./toast.js?v=5916cd6b";
+} from "../canvas.js?v=6dd264b0";
+import { exampleAssignments, removeExamples } from "../examples.js?v=6dd264b0";
+import { calendarFile, calendarFileName, upcomingForExport } from "../export.js?v=6dd264b0";
+import { t } from "../i18n.js?v=6dd264b0";
+import { deletedCanvasUids } from "../trash.js?v=6dd264b0";
+import { render } from "../main.js?v=6dd264b0";
+import { currentMovedDates, restoreMovedDates, showMovedDates } from "./canvasMovedBanner.js?v=6dd264b0";
+import { countAssignments, downloadFile, elements } from "./dom.js?v=6dd264b0";
+import { loadText, removeChoice, saveChoice, state, updateAssignments } from "./store.js?v=6dd264b0";
+import { showToast } from "./toast.js?v=6dd264b0";
 
 const CANVAS_IMPORTED_KEY = "homework-tracker.canvasImportedAt";
 

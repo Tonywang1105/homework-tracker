@@ -12,20 +12,21 @@ import {
   PLATFORMS,
   TYPE_LABELS,
   TYPES,
+  usesMoreOptions,
   validateAssignmentInput,
   withExtension,
-} from "../assignments.js?v=5916cd6b";
-import { suggestHours } from "../estimates.js?v=5916cd6b";
-import { formatList, t } from "../i18n.js?v=5916cd6b";
-import { latestLesson } from "../lessons.js?v=5916cd6b";
-import { weekdayOf } from "../plan.js?v=5916cd6b";
-import { render } from "../main.js?v=5916cd6b";
-import { createSeries, validateRepeat } from "../repeat.js?v=5916cd6b";
-import { formatSpent } from "../timer.js?v=5916cd6b";
-import { countAssignments, elements, formatDay, makeOption } from "./dom.js?v=5916cd6b";
-import { findAssignment, state, updateAssignments } from "./store.js?v=5916cd6b";
-import { showToast } from "./toast.js?v=5916cd6b";
-import { hasOwnHours, hoursLimit, weekdayName } from "./weekdayHours.js?v=5916cd6b";
+} from "../assignments.js?v=6dd264b0";
+import { suggestHours } from "../estimates.js?v=6dd264b0";
+import { formatList, t } from "../i18n.js?v=6dd264b0";
+import { latestLesson } from "../lessons.js?v=6dd264b0";
+import { weekdayOf } from "../plan.js?v=6dd264b0";
+import { render } from "../main.js?v=6dd264b0";
+import { createSeries, validateRepeat } from "../repeat.js?v=6dd264b0";
+import { formatSpent } from "../timer.js?v=6dd264b0";
+import { countAssignments, elements, formatDay, makeOption } from "./dom.js?v=6dd264b0";
+import { findAssignment, state, updateAssignments } from "./store.js?v=6dd264b0";
+import { showToast } from "./toast.js?v=6dd264b0";
+import { hasOwnHours, hoursLimit, weekdayName } from "./weekdayHours.js?v=6dd264b0";
 
 const lessonHint = document.getElementById("lesson-hint");
 const dayLoadLine = document.getElementById("day-load");
@@ -38,6 +39,26 @@ const hoursSuggestion = {
 };
 
 const FIELD_NAMES = ["title", "dueDate", "dueTime", "priority", "type", "platform", "hours", "weight", "repeat", "untilDate", "steps", "notes"];
+// The fields folded behind More options, so the form fits on a screen; only a name and a due date are needed.
+const MORE_FIELD_NAMES = ["type", "platform", "hours", "weight", "repeat", "untilDate", "steps"];
+const moreOptions = document.getElementById("more-options");
+const moreOptionsToggle = document.getElementById("more-options-toggle");
+
+export function startMoreOptions() {
+  moreOptionsToggle.addEventListener("click", () => setMoreOptionsOpen(moreOptions.hidden));
+}
+
+/** Opens or folds More options (folded again after each add, opened for an assignment that uses them). */
+export function setMoreOptionsOpen(open) {
+  moreOptions.hidden = !open;
+  moreOptionsToggle.setAttribute("aria-expanded", String(open));
+  renderMoreOptionsLabel();
+}
+
+/** "More options: type, where…" or "Fewer options", in the current language (also redrawn after a language change). */
+export function renderMoreOptionsLabel() {
+  moreOptionsToggle.textContent = t(moreOptions.hidden ? "form.more_options" : "form.fewer_options");
+}
 
 export function startHoursSuggestion() {
   for (const name of ["title", "course", "type", "hours"]) {
@@ -101,6 +122,10 @@ function readForm() {
 }
 
 function showErrors(errors) {
+  // An error in a folded field would be invisible, so its section opens first.
+  if (MORE_FIELD_NAMES.some((name) => errors[name])) {
+    setMoreOptionsOpen(true);
+  }
   for (const name of FIELD_NAMES) {
     const message = errors[name] ?? "";
     document.getElementById(`${name}-error`).textContent = message;
@@ -260,6 +285,8 @@ function fullNote(weekday, dayHours) {
 }
 
 function useHoursSuggestion() {
+  // Time needed is among More options, so open them to show what was filled in.
+  setMoreOptionsOpen(true);
   elements.form.elements.hours.value = hoursSuggestion.use.dataset.hours;
   updateHoursSuggestion();
   elements.form.elements.hours.focus();
@@ -289,6 +316,7 @@ export function updateRepeatFields() {
 
 function resetForm() {
   elements.form.reset();
+  setMoreOptionsOpen(false);
   updateHoursSuggestion();
   // Back to adding (after adding, a copy, or an edit), so say again what's needed.
   elements.formHint.hidden = state.editingId !== null;
@@ -334,6 +362,7 @@ function fillFormFrom(assignment) {
   fields.hours.value = assignment.hours ?? "";
   fields.weight.value = assignment.weight ?? "";
   fields.steps.value = (assignment.steps ?? []).map((step) => step.text).join("\n");
+  setMoreOptionsOpen(usesMoreOptions(assignment));
   updateStepsLabel();
   updateHoursSuggestion();
   showErrors({});

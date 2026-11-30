@@ -1,14 +1,14 @@
 // Settings: List or Calendar view, color theme, column width, and the workload line with its daily limit.
 
-import { formatHours, workload } from "../assignments.js?v=5916cd6b";
-import { t } from "../i18n.js?v=5916cd6b";
-import { clampFormWidth, DEFAULT_FORM_WIDTH, KEYBOARD_STEP } from "../layout.js?v=5916cd6b";
-import { render } from "../main.js?v=5916cd6b";
-import { parseDailyHours } from "../plan.js?v=5916cd6b";
-import { versionFromUrl } from "../version.js?v=5916cd6b";
-import { countAssignments, elements, formatDay } from "./dom.js?v=5916cd6b";
-import { removeChoice, saveChoice, state } from "./store.js?v=5916cd6b";
-import { showToast } from "./toast.js?v=5916cd6b";
+import { formatHours, workload } from "../assignments.js?v=6dd264b0";
+import { t } from "../i18n.js?v=6dd264b0";
+import { clampFormWidth, DEFAULT_FORM_WIDTH, KEYBOARD_STEP } from "../layout.js?v=6dd264b0";
+import { render } from "../main.js?v=6dd264b0";
+import { parseDailyHours } from "../plan.js?v=6dd264b0";
+import { versionFromUrl } from "../version.js?v=6dd264b0";
+import { countAssignments, elements, formatDay } from "./dom.js?v=6dd264b0";
+import { removeChoice, saveChoice, state } from "./store.js?v=6dd264b0";
+import { showToast } from "./toast.js?v=6dd264b0";
 
 export const VIEW_STORAGE_KEY = "homework-tracker.view";
 
@@ -141,8 +141,11 @@ export function renderWorkload(now) {
   const course = elements.courseFilter.value;
   const assignments = course ? state.assignments.filter((a) => a.course === course) : state.assignments;
   const { count, hours, unestimated, busiest } = workload(assignments, now);
-  elements.workload.hidden = count === 0;
-  if (count === 0) {
+  // While the This week box is showing it already sums up the week, so the line steps aside rather than show a
+  // slightly different total (the box counts to Sunday, the line the next 7 days). A course page keeps its line.
+  const weekBoxShowing = !document.getElementById("week-banner").hidden;
+  elements.workload.hidden = count === 0 || (course === "" && weekBoxShowing);
+  if (elements.workload.hidden) {
     return;
   }
   const heading = document.createElement("strong");
