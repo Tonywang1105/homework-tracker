@@ -15,18 +15,18 @@ import {
   usesMoreOptions,
   validateAssignmentInput,
   withExtension,
-} from "../assignments.js?v=6dd264b0";
-import { suggestHours } from "../estimates.js?v=6dd264b0";
-import { formatList, t } from "../i18n.js?v=6dd264b0";
-import { latestLesson } from "../lessons.js?v=6dd264b0";
-import { weekdayOf } from "../plan.js?v=6dd264b0";
-import { render } from "../main.js?v=6dd264b0";
-import { createSeries, validateRepeat } from "../repeat.js?v=6dd264b0";
-import { formatSpent } from "../timer.js?v=6dd264b0";
-import { countAssignments, elements, formatDay, makeOption } from "./dom.js?v=6dd264b0";
-import { findAssignment, state, updateAssignments } from "./store.js?v=6dd264b0";
-import { showToast } from "./toast.js?v=6dd264b0";
-import { hasOwnHours, hoursLimit, weekdayName } from "./weekdayHours.js?v=6dd264b0";
+} from "../assignments.js?v=79062824";
+import { suggestHours } from "../estimates.js?v=79062824";
+import { formatList, t } from "../i18n.js?v=79062824";
+import { latestLesson } from "../lessons.js?v=79062824";
+import { weekdayOf } from "../plan.js?v=79062824";
+import { render } from "../main.js?v=79062824";
+import { createSeries, validateRepeat } from "../repeat.js?v=79062824";
+import { formatSpent } from "../timer.js?v=79062824";
+import { countAssignments, elements, formatDay, makeOption } from "./dom.js?v=79062824";
+import { findAssignment, state, updateAssignments } from "./store.js?v=79062824";
+import { showToast } from "./toast.js?v=79062824";
+import { hasOwnHours, hoursLimit, weekdayName } from "./weekdayHours.js?v=79062824";
 
 const lessonHint = document.getElementById("lesson-hint");
 const dayLoadLine = document.getElementById("day-load");
@@ -40,7 +40,7 @@ const hoursSuggestion = {
 
 const FIELD_NAMES = ["title", "dueDate", "dueTime", "priority", "type", "platform", "hours", "weight", "repeat", "untilDate", "steps", "notes"];
 // The fields folded behind More options, so the form fits on a screen; only a name and a due date are needed.
-const MORE_FIELD_NAMES = ["type", "platform", "hours", "weight", "repeat", "untilDate", "steps"];
+const MORE_FIELD_NAMES = ["hours", "weight", "repeat", "untilDate", "steps"];
 const moreOptions = document.getElementById("more-options");
 const moreOptionsToggle = document.getElementById("more-options-toggle");
 

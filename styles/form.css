@@ -10,7 +10,7 @@
 }
 
 .field {
-  margin: 0 0 14px;
+  margin: 0 0 10px;
   min-width: 0;
 }
 
@@ -77,19 +77,45 @@ textarea {
   padding: 0;
 }
 
-.priority-option {
+/* Size: one row of three buttons (Big · Regular · Small); the chosen one is filled in. */
+.priority-options {
   display: flex;
-  align-items: center;
-  gap: 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.priority-option {
+  position: relative;
+  flex: 1;
+  text-align: center;
   font-weight: 400;
-  padding: 4px 0;
+  padding: 8px 4px;
   cursor: pointer;
 }
 
+.priority-option + .priority-option {
+  border-left: 1px solid var(--border);
+}
+
+/* The real radio button stays (for the keyboard and screen readers) but is drawn as the whole button. */
 .priority-option input {
-  width: 18px;
-  height: 18px;
+  position: absolute;
+  inset: 0;
+  opacity: 0;
   margin: 0;
+  cursor: pointer;
+}
+
+.priority-option:has(input:checked) {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+/* The keyboard's place: the text color, so it shows on the filled (chosen) button too. */
+.priority-option:has(input:focus-visible) {
+  outline: 3px solid var(--text);
+  outline-offset: -4px;
 }
 
 .form-actions {
@@ -180,6 +206,6 @@ textarea {
 /* "More options: type, where…": the optional extras fold behind it, so the form fits on a screen. */
 .more-options-toggle {
   align-self: flex-start;
-  margin: 0 0 12px;
+  margin: -4px 0 6px;
   text-align: left;
 }

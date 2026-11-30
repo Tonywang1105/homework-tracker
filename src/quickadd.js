@@ -1,8 +1,8 @@
 // Quick add: reading one typed line, like "MP4 cs124 fri 11:59pm", into an assignment's fields.
 // Words that aren't recognized stay in the title, so nothing typed is lost.
 
-import { toDateKey } from "./calendar.js?v=6dd264b0";
-import { shortCourseName } from "./canvas.js?v=6dd264b0";
+import { toDateKey } from "./calendar.js?v=79062824";
+import { shortCourseName } from "./canvas.js?v=79062824";
 
 const WEEKDAYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
 // Longer spellings people type for each weekday, mapped to the three-letter ones above.

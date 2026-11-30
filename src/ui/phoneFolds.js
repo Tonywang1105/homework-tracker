@@ -3,10 +3,10 @@
 // always show and the buttons stay hidden, so nothing there changes. Open or closed isn't saved: each visit starts
 // folded, and a count on the Filters button says when a filter is narrowing the list.
 
-import { activeFilterCount } from "../assignments.js?v=6dd264b0";
-import { t } from "../i18n.js?v=6dd264b0";
-import { elements } from "./dom.js?v=6dd264b0";
-import { state } from "./store.js?v=6dd264b0";
+import { activeFilterCount } from "../assignments.js?v=79062824";
+import { t } from "../i18n.js?v=79062824";
+import { elements } from "./dom.js?v=79062824";
+import { state } from "./store.js?v=79062824";
 
 const filtersToggle = document.getElementById("filters-toggle");
 const planBox = document.getElementById("today-plan");

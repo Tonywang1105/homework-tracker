@@ -1,17 +1,17 @@
 // Connects the page to the app: draws everything (render) and wires up the controls at start-up.
 
-import { courseNames, dueSoon, filterAssignments, groupAssignments, searchWords, splitRecentDone } from "./assignments.js?v=6dd264b0";
-import { currentMonth, shiftMonth } from "./calendar.js?v=6dd264b0";
-import { hasExamples } from "./examples.js?v=6dd264b0";
-import { t } from "./i18n.js?v=6dd264b0";
-import { parseSavedWidth } from "./layout.js?v=6dd264b0";
-import { DEFAULT_DAILY_HOURS, parseDailyHours, planStarts, todayPlan } from "./plan.js?v=6dd264b0";
-import { combineSeries } from "./repeat.js?v=6dd264b0";
-import { loadAssignments } from "./storage.js?v=6dd264b0";
-import { splitDeleted } from "./trash.js?v=6dd264b0";
-import { isSyncing, startAccount } from "./ui/account.js?v=6dd264b0";
-import { renderAgenda } from "./ui/agendaView.js?v=6dd264b0";
-import { startCalendarDrag } from "./ui/calendarDrag.js?v=6dd264b0";
+import { courseNames, dueSoon, filterAssignments, groupAssignments, searchWords, splitRecentDone } from "./assignments.js?v=79062824";
+import { currentMonth, shiftMonth } from "./calendar.js?v=79062824";
+import { hasExamples } from "./examples.js?v=79062824";
+import { t } from "./i18n.js?v=79062824";
+import { parseSavedWidth } from "./layout.js?v=79062824";
+import { DEFAULT_DAILY_HOURS, parseDailyHours, planStarts, todayPlan } from "./plan.js?v=79062824";
+import { combineSeries } from "./repeat.js?v=79062824";
+import { loadAssignments } from "./storage.js?v=79062824";
+import { splitDeleted } from "./trash.js?v=79062824";
+import { isSyncing, startAccount } from "./ui/account.js?v=79062824";
+import { renderAgenda } from "./ui/agendaView.js?v=79062824";
+import { startCalendarDrag } from "./ui/calendarDrag.js?v=79062824";
 import {
   handleCalendarClick,
   handleDetailsStepClick,
@@ -24,13 +24,13 @@ import {
   renderWeekdayHeadings,
   showMonth,
   toggleDetails,
-} from "./ui/calendarView.js?v=6dd264b0";
-import { renderCanvasMoved, startCanvasMoved } from "./ui/canvasMovedBanner.js?v=6dd264b0";
-import { handleCourseColorChange, loadChosenColors, updateCourseColors } from "./ui/colorsPanel.js?v=6dd264b0";
-import { renderCoursePage, startCoursePages } from "./ui/coursePage.js?v=6dd264b0";
-import { renderDeleted, startDeletedPanel } from "./ui/deletedPanel.js?v=6dd264b0";
-import { elements } from "./ui/dom.js?v=6dd264b0";
-import { renderFocus, startFocus, tickFocus } from "./ui/focus.js?v=6dd264b0";
+} from "./ui/calendarView.js?v=79062824";
+import { renderCanvasMoved, startCanvasMoved } from "./ui/canvasMovedBanner.js?v=79062824";
+import { handleCourseColorChange, loadChosenColors, updateCourseColors } from "./ui/colorsPanel.js?v=79062824";
+import { renderCoursePage, startCoursePages } from "./ui/coursePage.js?v=79062824";
+import { renderDeleted, startDeletedPanel } from "./ui/deletedPanel.js?v=79062824";
+import { elements } from "./ui/dom.js?v=79062824";
+import { renderFocus, startFocus, tickFocus } from "./ui/focus.js?v=79062824";
 import {
   closeForm,
   focusForm,
@@ -45,12 +45,12 @@ import {
   updateHoursSuggestion,
   updateRepeatFields,
   updateStepsLabel,
-} from "./ui/form.js?v=6dd264b0";
-import { offerGuide, startGuideListeners } from "./ui/guide.js?v=6dd264b0";
-import { rememberFocus, restoreFocus } from "./ui/keepFocus.js?v=6dd264b0";
-import { startCopyWeek } from "./ui/copyWeek.js?v=6dd264b0";
-import { startLanguage } from "./ui/language.js?v=6dd264b0";
-import { renderLessonBar, startLessonBar } from "./ui/lessonBar.js?v=6dd264b0";
+} from "./ui/form.js?v=79062824";
+import { offerGuide, startGuideListeners } from "./ui/guide.js?v=79062824";
+import { rememberFocus, restoreFocus } from "./ui/keepFocus.js?v=79062824";
+import { startCopyWeek } from "./ui/copyWeek.js?v=79062824";
+import { startLanguage } from "./ui/language.js?v=79062824";
+import { renderLessonBar, startLessonBar } from "./ui/lessonBar.js?v=79062824";
 import {
   applySavedFilters,
   emptyMessageText,
@@ -65,7 +65,7 @@ import {
   renderTodoRow,
   tickTimers,
   toggleDone,
-} from "./ui/list.js?v=6dd264b0";
+} from "./ui/list.js?v=79062824";
 import {
   addExamples,
   canvasPanel,
@@ -78,13 +78,13 @@ import {
   renderCanvasReminder,
   setPanelOpen,
   snoozeCanvasReminder,
-} from "./ui/panels.js?v=6dd264b0";
-import { renderPastePreviews, startPastePanels } from "./ui/pastePanel.js?v=6dd264b0";
-import { renderPhoneFolds, startPhoneFolds } from "./ui/phoneFolds.js?v=6dd264b0";
-import { startReminders } from "./ui/reminders.js?v=6dd264b0";
-import { handleQuickAddInput, handleQuickAddSubmit } from "./ui/quickAdd.js?v=6dd264b0";
-import { handleTodaySummaryClick, renderReview, renderTodaySummary } from "./ui/reviewPanel.js?v=6dd264b0";
-import { renderSelect, startSelect } from "./ui/select.js?v=6dd264b0";
+} from "./ui/panels.js?v=79062824";
+import { renderPastePreviews, startPastePanels } from "./ui/pastePanel.js?v=79062824";
+import { renderPhoneFolds, startPhoneFolds } from "./ui/phoneFolds.js?v=79062824";
+import { startReminders } from "./ui/reminders.js?v=79062824";
+import { handleQuickAddInput, handleQuickAddSubmit } from "./ui/quickAdd.js?v=79062824";
+import { handleTodaySummaryClick, renderReview, renderTodaySummary } from "./ui/reviewPanel.js?v=79062824";
+import { renderSelect, startSelect } from "./ui/select.js?v=79062824";
 import {
   applyTheme,
   applyWeekStart,
@@ -105,15 +105,15 @@ import {
   WEEK_STARTS,
   VIEW_STORAGE_KEY,
   VIEWS,
-} from "./ui/settings.js?v=6dd264b0";
-import { startShortcuts } from "./ui/shortcuts.js?v=6dd264b0";
-import { renderStorageNote, startStorageNote } from "./ui/storageNote.js?v=6dd264b0";
-import { renderTodayPlan, todayPlanList } from "./ui/todayPlan.js?v=6dd264b0";
-import { findAssignment, loadChoice, loadText, state, updateAssignments } from "./ui/store.js?v=6dd264b0";
-import { handleUndo, hideToast, showToast } from "./ui/toast.js?v=6dd264b0";
-import { renderWeekBanner, startWeekBanner } from "./ui/weekBanner.js?v=6dd264b0";
-import { renderWhatsNew, startWhatsNew } from "./ui/whatsNewBanner.js?v=6dd264b0";
-import { hoursLimit, renderWeekdayHours, startWeekdayHours } from "./ui/weekdayHours.js?v=6dd264b0";
+} from "./ui/settings.js?v=79062824";
+import { startShortcuts } from "./ui/shortcuts.js?v=79062824";
+import { renderStorageNote, startStorageNote } from "./ui/storageNote.js?v=79062824";
+import { renderTodayPlan, todayPlanList } from "./ui/todayPlan.js?v=79062824";
+import { findAssignment, loadChoice, loadText, state, updateAssignments } from "./ui/store.js?v=79062824";
+import { handleUndo, hideToast, showToast } from "./ui/toast.js?v=79062824";
+import { renderWeekBanner, startWeekBanner } from "./ui/weekBanner.js?v=79062824";
+import { renderWhatsNew, startWhatsNew } from "./ui/whatsNewBanner.js?v=79062824";
+import { hoursLimit, renderWeekdayHours, startWeekdayHours } from "./ui/weekdayHours.js?v=79062824";
 
 export function render() {
   // Redrawing replaces the rows, so note where keyboard focus is and put it back afterwards (see keepFocus.js).

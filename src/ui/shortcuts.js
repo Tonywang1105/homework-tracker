@@ -1,14 +1,14 @@
 // Keyboard shortcuts on a laptop: n adds, / searches, t switches views, ? lists them, Ctrl+Z (Cmd+Z) undoes
 // (src/shortcuts.js says which key is which).
 
-import { t } from "../i18n.js?v=6dd264b0";
-import { render } from "../main.js?v=6dd264b0";
-import { isUndoKey, nextView, SHORTCUTS, shortcutAction } from "../shortcuts.js?v=6dd264b0";
-import { elements } from "./dom.js?v=6dd264b0";
-import { panels, setPanelOpen } from "./panels.js?v=6dd264b0";
-import { setView, VIEWS } from "./settings.js?v=6dd264b0";
-import { state } from "./store.js?v=6dd264b0";
-import { canUndo, runUndo, showToast } from "./toast.js?v=6dd264b0";
+import { t } from "../i18n.js?v=79062824";
+import { render } from "../main.js?v=79062824";
+import { isUndoKey, nextView, SHORTCUTS, shortcutAction } from "../shortcuts.js?v=79062824";
+import { elements } from "./dom.js?v=79062824";
+import { panels, setPanelOpen } from "./panels.js?v=79062824";
+import { setView, VIEWS } from "./settings.js?v=79062824";
+import { state } from "./store.js?v=79062824";
+import { canUndo, runUndo, showToast } from "./toast.js?v=79062824";
 
 // The shortcuts are listed in Settings, so ? opens Settings at that section.
 const shortcutsPanel = panels.find((panel) => panel.panel.id === "settings-panel");

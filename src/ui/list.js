@@ -19,21 +19,21 @@ import {
   toggleStep,
   TYPE_LABELS,
   updateAssignment,
-} from "../assignments.js?v=6dd264b0";
-import { toDateKey } from "../calendar.js?v=6dd264b0";
-import { timerTagText } from "../focus.js?v=6dd264b0";
-import { t } from "../i18n.js?v=6dd264b0";
-import { latestLesson } from "../lessons.js?v=6dd264b0";
-import { render } from "../main.js?v=6dd264b0";
-import { stepDays } from "../plan.js?v=6dd264b0";
-import { spentText, startTimer, stopTimer } from "../timer.js?v=6dd264b0";
-import { dueFormatter, elements, formatDay, makeButton, makeOption, makeTag, showNote } from "./dom.js?v=6dd264b0";
-import { primeChime } from "./focus.js?v=6dd264b0";
-import { startCopying, startEditing, startExtending, stopEditing } from "./form.js?v=6dd264b0";
-import { askForLesson } from "./lessonBar.js?v=6dd264b0";
-import { toggleSelected } from "./select.js?v=6dd264b0";
-import { findAssignment, loadText, saveChoice, state, updateAssignments } from "./store.js?v=6dd264b0";
-import { showToast } from "./toast.js?v=6dd264b0";
+} from "../assignments.js?v=79062824";
+import { toDateKey } from "../calendar.js?v=79062824";
+import { timerTagText } from "../focus.js?v=79062824";
+import { t } from "../i18n.js?v=79062824";
+import { latestLesson } from "../lessons.js?v=79062824";
+import { render } from "../main.js?v=79062824";
+import { stepDays } from "../plan.js?v=79062824";
+import { spentText, startTimer, stopTimer } from "../timer.js?v=79062824";
+import { dueFormatter, elements, formatDay, makeButton, makeOption, makeTag, showNote } from "./dom.js?v=79062824";
+import { primeChime } from "./focus.js?v=79062824";
+import { startCopying, startEditing, startExtending, stopEditing } from "./form.js?v=79062824";
+import { askForLesson } from "./lessonBar.js?v=79062824";
+import { toggleSelected } from "./select.js?v=79062824";
+import { findAssignment, loadText, saveChoice, state, updateAssignments } from "./store.js?v=79062824";
+import { showToast } from "./toast.js?v=79062824";
 
 const FILTERS_KEY = "homework-tracker.filters";
 // How long Undo is offered after deleting a row (Yihao's choice: 5 seconds felt a little short). After that it

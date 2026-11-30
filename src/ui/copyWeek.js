@@ -1,12 +1,12 @@
 // Copy this week, in the Weekly review: unfinished work from today through next Sunday as plain text, grouped by
 // day, to paste into notes or a chat. Notes aren't included, since they often hold personal hints and links.
 
-import { formatHours, toDueDate } from "../assignments.js?v=6dd264b0";
-import { t } from "../i18n.js?v=6dd264b0";
-import { weekToCopy } from "../review.js?v=6dd264b0";
-import { countAssignments, formatDay, timeFormatter } from "./dom.js?v=6dd264b0";
-import { state } from "./store.js?v=6dd264b0";
-import { showToast } from "./toast.js?v=6dd264b0";
+import { formatHours, toDueDate } from "../assignments.js?v=79062824";
+import { t } from "../i18n.js?v=79062824";
+import { weekToCopy } from "../review.js?v=79062824";
+import { countAssignments, formatDay, timeFormatter } from "./dom.js?v=79062824";
+import { state } from "./store.js?v=79062824";
+import { showToast } from "./toast.js?v=79062824";
 
 const copy = {
   button: document.getElementById("copy-week"),

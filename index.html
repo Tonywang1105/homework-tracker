@@ -27,15 +27,15 @@
       }
     </script>
     <!-- In this order: when two rules are equally specific, the later file wins. -->
-    <link rel="stylesheet" href="styles/base.css?v=6dd264b0" />
-    <link rel="stylesheet" href="styles/form.css?v=6dd264b0" />
-    <link rel="stylesheet" href="styles/list.css?v=6dd264b0" />
-    <link rel="stylesheet" href="styles/calendar.css?v=6dd264b0" />
-    <link rel="stylesheet" href="styles/agenda.css?v=6dd264b0" />
-    <link rel="stylesheet" href="styles/types.css?v=6dd264b0" />
-    <link rel="stylesheet" href="styles/panels.css?v=6dd264b0" />
-    <link rel="stylesheet" href="styles/messages.css?v=6dd264b0" />
-    <script type="module" src="src/main.js?v=6dd264b0"></script>
+    <link rel="stylesheet" href="styles/base.css?v=79062824" />
+    <link rel="stylesheet" href="styles/form.css?v=79062824" />
+    <link rel="stylesheet" href="styles/list.css?v=79062824" />
+    <link rel="stylesheet" href="styles/calendar.css?v=79062824" />
+    <link rel="stylesheet" href="styles/agenda.css?v=79062824" />
+    <link rel="stylesheet" href="styles/types.css?v=79062824" />
+    <link rel="stylesheet" href="styles/panels.css?v=79062824" />
+    <link rel="stylesheet" href="styles/messages.css?v=79062824" />
+    <script type="module" src="src/main.js?v=79062824"></script>
   </head>
   <body>
     <!-- Only shown when focused, so keyboard users can jump past the form straight to the list. -->
@@ -76,7 +76,7 @@
         </button>
         <h2 id="form-heading">Add an assignment</h2>
         <!-- A first-time user (Julia, 10/27) couldn't tell what she could skip. Shown while adding only. -->
-        <p id="form-hint" class="form-hint" data-i18n="form.hint">Only a name and a due date are needed. Everything else is optional.</p>
+        <p id="form-hint" class="form-hint" data-i18n="form.hint">Only a name and a due date are needed.</p>
         <form id="assignment-form" novalidate>
           <div class="field">
             <label for="title"><span data-i18n="form.assignment">Assignment</span> <span class="required" aria-hidden="true" data-i18n="form.required">required</span></label>
@@ -111,22 +111,46 @@
           <!-- "Wed, 11/11 already has ~5 h due: Midterm 2 and Problem Set 7.", filled in by updateDayLoad in form.js. -->
           <p id="day-load" class="day-load" aria-live="polite" hidden></p>
 
+          <!-- One row of three buttons; the full words ("Big assignment") are kept for screen readers and the hover note. -->
           <fieldset class="field priority-picker">
             <legend data-i18n="form.size">Size</legend>
-            <label class="priority-option">
-              <input type="radio" name="priority" value="big" checked />
-              <span><strong data-i18n="size.big">Big</strong> <span data-i18n="form.size_assignment">assignment</span></span>
-            </label>
-            <label class="priority-option">
-              <input type="radio" name="priority" value="regular" />
-              <span><strong data-i18n="size.regular">Regular</strong> <span data-i18n="form.size_assignment">assignment</span></span>
-            </label>
-            <label class="priority-option">
-              <input type="radio" name="priority" value="small" />
-              <span><strong data-i18n="size.small">Small</strong> <span data-i18n="form.size_reminder">reminder</span></span>
-            </label>
+            <div class="priority-options">
+              <label class="priority-option" title="Big assignment" data-i18n-title="aria.size_big">
+                <input type="radio" name="priority" value="big" checked />
+                <span><strong data-i18n="size.big">Big</strong><span class="visually-hidden"> <span data-i18n="form.size_assignment">assignment</span></span></span>
+              </label>
+              <label class="priority-option" title="Regular assignment" data-i18n-title="aria.size_regular">
+                <input type="radio" name="priority" value="regular" />
+                <span><strong data-i18n="size.regular">Regular</strong><span class="visually-hidden"> <span data-i18n="form.size_assignment">assignment</span></span></span>
+              </label>
+              <label class="priority-option" title="Small reminder" data-i18n-title="aria.size_small">
+                <input type="radio" name="priority" value="small" />
+                <span><strong data-i18n="size.small">Small</strong><span class="visually-hidden"> <span data-i18n="form.size_reminder">reminder</span></span></span>
+              </label>
+            </div>
             <p class="field-error" id="priority-error"></p>
           </fieldset>
+
+          <!-- Type and Where, side by side so they are easy to spot; the rest of the extras are under More options. -->
+          <div class="field-row">
+            <div class="field">
+              <label for="type" data-i18n="form.type">Type</label>
+              <select id="type" name="type">
+                <option value="auto" data-i18n="form.type_guess">Guess from title</option>
+                <option value="" data-i18n="form.type_none">None</option>
+                <!-- main.js adds one option per type, from the same list the rest of the app uses. -->
+              </select>
+              <p class="field-error" id="type-error"></p>
+            </div>
+            <div class="field">
+              <label for="platform" title="Where it's done and handed in" data-i18n-title="title.where"><span data-i18n="form.where">Where</span> <span class="optional" data-i18n="form.optional">optional</span></label>
+              <select id="platform" name="platform">
+                <option value="" data-i18n="form.not_set">Not set</option>
+                <!-- main.js adds one option per place, from the list in src/assignments.js. -->
+              </select>
+              <p class="field-error" id="platform-error"></p>
+            </div>
+          </div>
 
           <!-- What the last finished work like this one taught (src/lessons.js); it and the estimate below show even while More
                options is folded. -->
@@ -138,27 +162,8 @@
           </p>
           <!-- The optional extras fold behind this, so the form fits on a screen (src/ui/form.js opens them for an
                assignment that uses any, and for a form error in them). -->
-          <button type="button" id="more-options-toggle" class="link-button more-options-toggle" aria-expanded="false" aria-controls="more-options">More options: type, where, time needed, worth, repeat, steps</button>
+          <button type="button" id="more-options-toggle" class="link-button more-options-toggle" aria-expanded="false" aria-controls="more-options">More options: time needed, worth, repeat, steps</button>
           <div id="more-options" class="more-options" hidden>
-            <div class="field">
-              <label for="type" data-i18n="form.type">Type</label>
-              <select id="type" name="type">
-                <option value="auto" data-i18n="form.type_guess">Guess from title</option>
-                <option value="" data-i18n="form.type_none">None</option>
-                <!-- main.js adds one option per type, from the same list the rest of the app uses. -->
-              </select>
-              <p class="field-error" id="type-error"></p>
-            </div>
-
-            <div class="field">
-              <label for="platform"><span data-i18n="form.where">Where</span> <span class="optional" data-i18n="form.where_note">optional, where it's done</span></label>
-              <select id="platform" name="platform">
-                <option value="" data-i18n="form.not_set">Not set</option>
-                <!-- main.js adds one option per place, from the list in src/assignments.js. -->
-              </select>
-              <p class="field-error" id="platform-error"></p>
-            </div>
-
             <div class="field">
               <label for="hours"><span data-i18n="form.hours">Time needed</span> <span class="optional" data-i18n="form.hours_note">hours, optional</span></label>
               <input id="hours" name="hours" type="number" min="0.25" max="40" step="0.25" inputmode="decimal" placeholder="e.g. 2" data-i18n-placeholder="form.hours_ph" />
@@ -203,7 +208,7 @@
 
           <div class="field">
             <label for="notes"><span data-i18n="form.notes">Notes</span> <span class="optional" data-i18n="form.optional">optional</span></label>
-            <textarea id="notes" name="notes" rows="4" placeholder="Slides to review, hints, links…" data-i18n-placeholder="form.notes_ph"></textarea>
+            <textarea id="notes" name="notes" rows="2" placeholder="Slides to review, hints, links…" data-i18n-placeholder="form.notes_ph"></textarea>
             <p class="field-error" id="notes-error"></p>
           </div>
 

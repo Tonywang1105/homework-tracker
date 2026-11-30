@@ -3,9 +3,9 @@
 // "Show the tour again" in Settings brings it back. Called the guide here so it isn't confused with
 // the tour test in tests/tour.js.
 
-import { t } from "../i18n.js?v=6dd264b0";
-import { elements } from "./dom.js?v=6dd264b0";
-import { loadText, saveChoice } from "./store.js?v=6dd264b0";
+import { t } from "../i18n.js?v=79062824";
+import { elements } from "./dom.js?v=79062824";
+import { loadText, saveChoice } from "./store.js?v=79062824";
 
 const GUIDE_SEEN_KEY = "homework-tracker.guideSeen";
 

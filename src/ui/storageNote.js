@@ -1,11 +1,11 @@
 // The note above the list on an iPhone's browser while signed out: the list may be deleted after 7 days unopened, so
 // add the app to the Home Screen or sign in (see src/storageNote.js). Got it hides it on this device.
 
-import { render } from "../main.js?v=6dd264b0";
-import { isAppleMobile, needsStorageNote } from "../storageNote.js?v=6dd264b0";
-import { isSignedIn } from "./account.js?v=6dd264b0";
-import { elements } from "./dom.js?v=6dd264b0";
-import { loadText, saveChoice, state } from "./store.js?v=6dd264b0";
+import { render } from "../main.js?v=79062824";
+import { isAppleMobile, needsStorageNote } from "../storageNote.js?v=79062824";
+import { isSignedIn } from "./account.js?v=79062824";
+import { elements } from "./dom.js?v=79062824";
+import { loadText, saveChoice, state } from "./store.js?v=79062824";
 
 const DISMISSED_KEY = "homework-tracker.storageNoteSeen";
 
