@@ -1,7 +1,7 @@
 // Pure logic for assignments: no DOM and no storage, so it can be unit-tested with Node.
 
-import { formatNumber, t, tCount } from "./i18n.js?v=faa92cd5";
-import { withTimerStopped } from "./timer.js?v=faa92cd5";
+import { formatNumber, t, tCount } from "./i18n.js?v=db222d8e";
+import { withTimerStopped } from "./timer.js?v=db222d8e";
 
 // Sizes, most important first: ties in due time and busy calendar days follow this order.
 export const PRIORITIES = ["big", "regular", "small"];
@@ -135,7 +135,7 @@ export function validateAssignmentInput(input) {
   if (Object.keys(errors).length > 0) {
     return { ok: false, errors };
   }
-  // "Guess from title" is saved as the guess, so renaming the assignment later doesn't change its type.
+  // "From title" (the guess) is saved as the guessed type, so renaming the assignment later doesn't change its type.
   const type = chosenType === AUTO_TYPE ? guessType(title) : chosenType;
   return { ok: true, fields: { title, course, dueDate, dueTime, priority, notes, type, hours, steps, platform, weight } };
 }

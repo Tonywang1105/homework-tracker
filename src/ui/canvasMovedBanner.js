@@ -1,12 +1,12 @@
 // The box above the list naming the due dates a Canvas re-import moved, earlier ones first, until Got it. Kept on
 // this device, so it's still there after a reload: a moved deadline is easy to miss in a message that disappears.
 
-import { toDueDate } from "../assignments.js?v=faa92cd5";
-import { addMovedDates, readMovedDates } from "../canvas.js?v=faa92cd5";
-import { t } from "../i18n.js?v=faa92cd5";
-import { render } from "../main.js?v=faa92cd5";
-import { dueFormatter, elements } from "./dom.js?v=faa92cd5";
-import { loadText, removeChoice, saveChoice } from "./store.js?v=faa92cd5";
+import { toDueDate } from "../assignments.js?v=db222d8e";
+import { addMovedDates, readMovedDates } from "../canvas.js?v=db222d8e";
+import { t } from "../i18n.js?v=db222d8e";
+import { render } from "../main.js?v=db222d8e";
+import { dueFormatter, elements } from "./dom.js?v=db222d8e";
+import { loadText, removeChoice, saveChoice } from "./store.js?v=db222d8e";
 
 const MOVED_KEY = "homework-tracker.canvasMovedDates";
 

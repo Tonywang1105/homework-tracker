@@ -1,7 +1,7 @@
 // Pure logic for the month calendar: which days the grid shows and which assignments fall on each.
 // No DOM, so it can be unit-tested with Node, like assignments.js.
 
-import { PRIORITIES, sortByDue } from "./assignments.js?v=faa92cd5";
+import { PRIORITIES, sortByDue } from "./assignments.js?v=db222d8e";
 
 const DAYS_PER_WEEK = 7;
 

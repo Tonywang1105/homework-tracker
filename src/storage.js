@@ -1,6 +1,6 @@
 // Saves the assignment list in the browser's localStorage as JSON.
 
-import { t } from "./i18n.js?v=faa92cd5";
+import { t } from "./i18n.js?v=db222d8e";
 
 export const STORAGE_KEY = "homework-tracker.assignments.v1";
 

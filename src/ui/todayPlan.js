@@ -1,13 +1,13 @@
 // Today's plan, at the top of the list: what's overdue, what's due today, and the hours the start-date
 // plan (src/plan.js) fits into today, each with Start, so "what should I do now?" has one answer.
 
-import { assignmentType, describeDue, formatHours } from "../assignments.js?v=faa92cd5";
-import { toDateKey } from "../calendar.js?v=faa92cd5";
-import { t } from "../i18n.js?v=faa92cd5";
-import { makeTag } from "./dom.js?v=faa92cd5";
-import { makeTimerClock, stepSchedule, timerButton } from "./list.js?v=faa92cd5";
-import { state } from "./store.js?v=faa92cd5";
-import { hoursLimit } from "./weekdayHours.js?v=faa92cd5";
+import { assignmentType, describeDue, formatHours } from "../assignments.js?v=db222d8e";
+import { toDateKey } from "../calendar.js?v=db222d8e";
+import { t } from "../i18n.js?v=db222d8e";
+import { makeTag } from "./dom.js?v=db222d8e";
+import { makeTimerClock, stepSchedule, timerButton } from "./list.js?v=db222d8e";
+import { state } from "./store.js?v=db222d8e";
+import { hoursLimit } from "./weekdayHours.js?v=db222d8e";
 
 const box = document.getElementById("today-plan");
 const total = document.getElementById("today-plan-total");

@@ -2,11 +2,11 @@
 // whether that's an extension). A mouse drags once it moves a little; a finger has to press and hold first, so a
 // quick swipe still scrolls the page. A plain click still opens the details box.
 
-import { rescheduleTo } from "../assignments.js?v=faa92cd5";
-import { t } from "../i18n.js?v=faa92cd5";
-import { elements, formatDay } from "./dom.js?v=faa92cd5";
-import { findAssignment, state, updateAssignments } from "./store.js?v=faa92cd5";
-import { showToast } from "./toast.js?v=faa92cd5";
+import { rescheduleTo } from "../assignments.js?v=db222d8e";
+import { t } from "../i18n.js?v=db222d8e";
+import { elements, formatDay } from "./dom.js?v=db222d8e";
+import { findAssignment, state, updateAssignments } from "./store.js?v=db222d8e";
+import { showToast } from "./toast.js?v=db222d8e";
 
 const MOUSE_START_DISTANCE = 6;
 const TOUCH_HOLD_MS = 450;

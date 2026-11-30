@@ -1,12 +1,12 @@
 // The Agenda view: overdue work, then the next two weeks day by day, made for reading on a phone.
 // Tapping an assignment opens the same details box as the calendar.
 
-import { formatHours, toDueDate, totalHours } from "../assignments.js?v=faa92cd5";
-import { buildAgenda } from "../calendar.js?v=faa92cd5";
-import { t } from "../i18n.js?v=faa92cd5";
-import { elements, formatDay, makeButton, timeFormatter } from "./dom.js?v=faa92cd5";
-import { renderTags } from "./list.js?v=faa92cd5";
-import { state } from "./store.js?v=faa92cd5";
+import { formatHours, toDueDate, totalHours } from "../assignments.js?v=db222d8e";
+import { buildAgenda } from "../calendar.js?v=db222d8e";
+import { t } from "../i18n.js?v=db222d8e";
+import { elements, formatDay, makeButton, timeFormatter } from "./dom.js?v=db222d8e";
+import { renderTags } from "./list.js?v=db222d8e";
+import { state } from "./store.js?v=db222d8e";
 
 const AGENDA_DAYS = 14;
 

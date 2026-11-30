@@ -49,7 +49,7 @@ const PHRASES = {
   "form.size_assignment": ["assignment", "作业", "(tarea)"],
   "form.size_reminder": ["reminder", "提醒", "(recordatorio)"],
   "form.type": ["Type", "类型", "Tipo"],
-  "form.type_guess": ["Guess from title", "根据标题猜测", "Adivinar por el título"],
+  "form.type_guess": ["From title", "按标题", "Por el título"],
   "form.type_none": ["None", "无", "Ninguno"],
   "form.where": ["Where", "平台", "Dónde"],
   "title.where": ["Where it's done and handed in", "作业在哪里完成和提交", "Dónde se hace y se entrega"],

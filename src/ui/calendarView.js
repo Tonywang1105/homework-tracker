@@ -1,13 +1,13 @@
 // The month calendar, its details box, and the Due soon chips above it.
 
-import { assignmentType, describeDue, formatHours, formatHoursPlain, stepProgress, toDueDate, totalHours, TYPE_LABELS, TYPES } from "../assignments.js?v=faa92cd5";
-import { buildMonthGrid, calendarTagText, isPastWeek, visibleOnDay } from "../calendar.js?v=faa92cd5";
-import { t } from "../i18n.js?v=faa92cd5";
-import { render } from "../main.js?v=faa92cd5";
-import { DATE_LOCALE, elements, formatDay, makeButton, monthFormatter, showNote, timeFormatter } from "./dom.js?v=faa92cd5";
-import { startAddingOn } from "./form.js?v=faa92cd5";
-import { renderDueParts, renderSteps, renderTags, toggleAssignmentStep } from "./list.js?v=faa92cd5";
-import { findAssignment, state } from "./store.js?v=faa92cd5";
+import { assignmentType, describeDue, formatHours, formatHoursPlain, stepProgress, toDueDate, totalHours, TYPE_LABELS, TYPES } from "../assignments.js?v=db222d8e";
+import { buildMonthGrid, calendarTagText, isPastWeek, visibleOnDay } from "../calendar.js?v=db222d8e";
+import { t } from "../i18n.js?v=db222d8e";
+import { render } from "../main.js?v=db222d8e";
+import { DATE_LOCALE, elements, formatDay, makeButton, monthFormatter, showNote, timeFormatter } from "./dom.js?v=db222d8e";
+import { startAddingOn } from "./form.js?v=db222d8e";
+import { renderDueParts, renderSteps, renderTags, toggleAssignmentStep } from "./list.js?v=db222d8e";
+import { findAssignment, state } from "./store.js?v=db222d8e";
 
 // A day shows at most this many lines (tags, or tags plus a "+N more" link), so one busy day can't stretch its week.
 const MAX_LINES_PER_DAY = 3;

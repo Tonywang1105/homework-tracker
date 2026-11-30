@@ -1,11 +1,11 @@
 // Recently deleted, in Settings: what was deleted in the last 30 days, each with Restore, and Delete all now.
 // The rules are in src/trash.js; store.js keeps the list up to date as assignments are deleted.
 
-import { t } from "../i18n.js?v=faa92cd5";
-import { deletedAgo, restoreDeleted } from "../trash.js?v=faa92cd5";
-import { countAssignments, makeButton } from "./dom.js?v=faa92cd5";
-import { state, updateDeleted } from "./store.js?v=faa92cd5";
-import { showToast } from "./toast.js?v=faa92cd5";
+import { t } from "../i18n.js?v=db222d8e";
+import { deletedAgo, restoreDeleted } from "../trash.js?v=db222d8e";
+import { countAssignments, makeButton } from "./dom.js?v=db222d8e";
+import { state, updateDeleted } from "./store.js?v=db222d8e";
+import { showToast } from "./toast.js?v=db222d8e";
 
 const settingsPanel = document.getElementById("settings-panel");
 const list = document.getElementById("deleted-list");

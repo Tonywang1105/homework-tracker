@@ -1,10 +1,10 @@
 // Reminders on this device: while the app is open, a notification when unfinished work is due soon (src/reminders.js
 // decides which). Turning it on asks the browser for permission; if it can't or won't, Settings says why.
 
-import { describeDue } from "../assignments.js?v=faa92cd5";
-import { t } from "../i18n.js?v=faa92cd5";
-import { dueReminders, readSentReminders } from "../reminders.js?v=faa92cd5";
-import { loadText, removeChoice, saveChoice, state } from "./store.js?v=faa92cd5";
+import { describeDue } from "../assignments.js?v=db222d8e";
+import { t } from "../i18n.js?v=db222d8e";
+import { dueReminders, readSentReminders } from "../reminders.js?v=db222d8e";
+import { loadText, removeChoice, saveChoice, state } from "./store.js?v=db222d8e";
 
 const ON_KEY = "homework-tracker.reminders";
 const SENT_KEY = "homework-tracker.remindersSent";

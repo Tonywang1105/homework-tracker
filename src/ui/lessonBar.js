@@ -1,11 +1,11 @@
 // The "how did it go?" bar: after big or regular work is marked done, one optional line for next time, saved on
 // that assignment (src/lessons.js shows it on the next one of its kind). It stays until saved or skipped.
 
-import { updateAssignment } from "../assignments.js?v=faa92cd5";
-import { t } from "../i18n.js?v=faa92cd5";
-import { asksForLesson, cleanLesson } from "../lessons.js?v=faa92cd5";
-import { findAssignment, state, updateAssignments } from "./store.js?v=faa92cd5";
-import { showToast } from "./toast.js?v=faa92cd5";
+import { updateAssignment } from "../assignments.js?v=db222d8e";
+import { t } from "../i18n.js?v=db222d8e";
+import { asksForLesson, cleanLesson } from "../lessons.js?v=db222d8e";
+import { findAssignment, state, updateAssignments } from "./store.js?v=db222d8e";
+import { showToast } from "./toast.js?v=db222d8e";
 
 const bar = {
   form: document.getElementById("lesson-bar"),

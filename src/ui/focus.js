@@ -9,12 +9,12 @@ import {
   parseFocusBreak,
   parseFocusSettings,
   parseWorkMinutes,
-} from "../focus.js?v=faa92cd5";
-import { t } from "../i18n.js?v=faa92cd5";
-import { render } from "../main.js?v=faa92cd5";
-import { formatClock, startTimer } from "../timer.js?v=faa92cd5";
-import { findAssignment, loadText, removeChoice, saveChoice, state, updateAssignments } from "./store.js?v=faa92cd5";
-import { showToast } from "./toast.js?v=faa92cd5";
+} from "../focus.js?v=db222d8e";
+import { t } from "../i18n.js?v=db222d8e";
+import { render } from "../main.js?v=db222d8e";
+import { formatClock, startTimer } from "../timer.js?v=db222d8e";
+import { findAssignment, loadText, removeChoice, saveChoice, state, updateAssignments } from "./store.js?v=db222d8e";
+import { showToast } from "./toast.js?v=db222d8e";
 
 const FOCUS_KEY = "homework-tracker.focus";
 const BREAK_KEY = "homework-tracker.focusBreak";

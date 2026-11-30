@@ -1,10 +1,10 @@
 // The "New:" banner above the list: features added since this device last looked (src/whatsNew.js), until Got it.
 
-import { t } from "../i18n.js?v=faa92cd5";
-import { render } from "../main.js?v=faa92cd5";
-import { NOTES, notesToShow } from "../whatsNew.js?v=faa92cd5";
-import { elements } from "./dom.js?v=faa92cd5";
-import { loadText, saveChoice, state } from "./store.js?v=faa92cd5";
+import { t } from "../i18n.js?v=db222d8e";
+import { render } from "../main.js?v=db222d8e";
+import { NOTES, notesToShow } from "../whatsNew.js?v=db222d8e";
+import { elements } from "./dom.js?v=db222d8e";
+import { loadText, saveChoice, state } from "./store.js?v=db222d8e";
 
 const SEEN_KEY = "homework-tracker.newsSeen";
 // Names in the banner's one line before "and N more".

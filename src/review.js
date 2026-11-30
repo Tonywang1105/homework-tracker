@@ -1,9 +1,9 @@
 // The weekly review: how this week went (Monday to Sunday, by due date) and how next week looks.
 
-import { sortByDue, toDueDate, totalHours } from "./assignments.js?v=faa92cd5";
-import { toDateKey } from "./calendar.js?v=faa92cd5";
-import { DEFAULT_DAILY_HOURS } from "./plan.js?v=faa92cd5";
-import { withTimerStopped } from "./timer.js?v=faa92cd5";
+import { sortByDue, toDueDate, totalHours } from "./assignments.js?v=db222d8e";
+import { toDateKey } from "./calendar.js?v=db222d8e";
+import { DEFAULT_DAILY_HOURS } from "./plan.js?v=db222d8e";
+import { withTimerStopped } from "./timer.js?v=db222d8e";
 
 /**
  * This week's and next week's summary, counting by due date (the app doesn't record when work was done).

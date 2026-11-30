@@ -15,18 +15,18 @@ import {
   usesMoreOptions,
   validateAssignmentInput,
   withExtension,
-} from "../assignments.js?v=faa92cd5";
-import { suggestHours } from "../estimates.js?v=faa92cd5";
-import { formatList, t } from "../i18n.js?v=faa92cd5";
-import { latestLesson } from "../lessons.js?v=faa92cd5";
-import { weekdayOf } from "../plan.js?v=faa92cd5";
-import { render } from "../main.js?v=faa92cd5";
-import { createSeries, validateRepeat } from "../repeat.js?v=faa92cd5";
-import { formatSpent } from "../timer.js?v=faa92cd5";
-import { countAssignments, elements, formatDay, makeOption } from "./dom.js?v=faa92cd5";
-import { findAssignment, state, updateAssignments } from "./store.js?v=faa92cd5";
-import { showToast } from "./toast.js?v=faa92cd5";
-import { hasOwnHours, hoursLimit, weekdayName } from "./weekdayHours.js?v=faa92cd5";
+} from "../assignments.js?v=db222d8e";
+import { suggestHours } from "../estimates.js?v=db222d8e";
+import { formatList, t } from "../i18n.js?v=db222d8e";
+import { latestLesson } from "../lessons.js?v=db222d8e";
+import { weekdayOf } from "../plan.js?v=db222d8e";
+import { render } from "../main.js?v=db222d8e";
+import { createSeries, validateRepeat } from "../repeat.js?v=db222d8e";
+import { formatSpent } from "../timer.js?v=db222d8e";
+import { countAssignments, elements, formatDay, makeOption } from "./dom.js?v=db222d8e";
+import { findAssignment, state, updateAssignments } from "./store.js?v=db222d8e";
+import { showToast } from "./toast.js?v=db222d8e";
+import { hasOwnHours, hoursLimit, weekdayName } from "./weekdayHours.js?v=db222d8e";
 
 const lessonHint = document.getElementById("lesson-hint");
 const dayLoadLine = document.getElementById("day-load");

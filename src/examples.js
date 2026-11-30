@@ -1,8 +1,8 @@
 // Example assignments, so someone trying the app (a classmate giving feedback) can see every
 // feature without entering their own homework. No DOM, so it can be unit-tested with Node.
 
-import { createAssignment, validateAssignmentInput } from "./assignments.js?v=faa92cd5";
-import { toDateKey } from "./calendar.js?v=faa92cd5";
+import { createAssignment, validateAssignmentInput } from "./assignments.js?v=db222d8e";
+import { toDateKey } from "./calendar.js?v=db222d8e";
 
 // Due dates are days from today, so the examples always look current. Together they show every
 // size and type, notes, one overdue and one finished assignment, a busy day ("+N more"), and grade weights on

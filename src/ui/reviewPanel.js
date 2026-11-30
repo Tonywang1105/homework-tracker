@@ -1,18 +1,18 @@
 // The Weekly review panel: this week (due, done, overdue, still to come), next week (how much, busiest day) and the
 // semester so far (with Archive), and the one-line summary above the list that leads to it.
 
-import { formatHours, formatHoursPlain } from "../assignments.js?v=faa92cd5";
-import { createBackup } from "../backup.js?v=faa92cd5";
-import { toDateKey } from "../calendar.js?v=faa92cd5";
-import { t, tCount } from "../i18n.js?v=faa92cd5";
-import { doneStreak, finishedThisWeek, todaySummary, weekReview } from "../review.js?v=faa92cd5";
-import { semesterSummary } from "../semester.js?v=faa92cd5";
-import { formatSpent } from "../timer.js?v=faa92cd5";
-import { countAssignments, DATE_LOCALE, downloadFile, formatDay, makeButton } from "./dom.js?v=faa92cd5";
-import { panels, setPanelOpen } from "./panels.js?v=faa92cd5";
-import { setView } from "./settings.js?v=faa92cd5";
-import { state, updateAssignments } from "./store.js?v=faa92cd5";
-import { showToast } from "./toast.js?v=faa92cd5";
+import { formatHours, formatHoursPlain } from "../assignments.js?v=db222d8e";
+import { createBackup } from "../backup.js?v=db222d8e";
+import { toDateKey } from "../calendar.js?v=db222d8e";
+import { t, tCount } from "../i18n.js?v=db222d8e";
+import { doneStreak, finishedThisWeek, todaySummary, weekReview } from "../review.js?v=db222d8e";
+import { semesterSummary } from "../semester.js?v=db222d8e";
+import { formatSpent } from "../timer.js?v=db222d8e";
+import { countAssignments, DATE_LOCALE, downloadFile, formatDay, makeButton } from "./dom.js?v=db222d8e";
+import { panels, setPanelOpen } from "./panels.js?v=db222d8e";
+import { setView } from "./settings.js?v=db222d8e";
+import { state, updateAssignments } from "./store.js?v=db222d8e";
+import { showToast } from "./toast.js?v=db222d8e";
 
 // Today's assignments named in the summary line before it says "+N more".
 const MAX_NAMED_TODAY = 3;

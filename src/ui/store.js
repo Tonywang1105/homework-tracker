@@ -1,13 +1,13 @@
 // The app's in-memory state, saving the list, and remembered settings in localStorage.
 
-import { currentMonth } from "../calendar.js?v=faa92cd5";
-import { t } from "../i18n.js?v=faa92cd5";
-import { render } from "../main.js?v=faa92cd5";
-import { DEFAULT_DAILY_HOURS } from "../plan.js?v=faa92cd5";
-import { saveAssignments } from "../storage.js?v=faa92cd5";
-import { withDeletions } from "../trash.js?v=faa92cd5";
-import { syncAssignments } from "./account.js?v=faa92cd5";
-import { showToast } from "./toast.js?v=faa92cd5";
+import { currentMonth } from "../calendar.js?v=db222d8e";
+import { t } from "../i18n.js?v=db222d8e";
+import { render } from "../main.js?v=db222d8e";
+import { DEFAULT_DAILY_HOURS } from "../plan.js?v=db222d8e";
+import { saveAssignments } from "../storage.js?v=db222d8e";
+import { withDeletions } from "../trash.js?v=db222d8e";
+import { syncAssignments } from "./account.js?v=db222d8e";
+import { showToast } from "./toast.js?v=db222d8e";
 
 export const state = {
   // The live assignments; every screen draws from these.

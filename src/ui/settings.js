@@ -1,14 +1,14 @@
 // Settings: List or Calendar view, color theme, column width, and the workload line with its daily limit.
 
-import { formatHours, workload } from "../assignments.js?v=faa92cd5";
-import { t } from "../i18n.js?v=faa92cd5";
-import { clampFormWidth, DEFAULT_FORM_WIDTH, KEYBOARD_STEP } from "../layout.js?v=faa92cd5";
-import { render } from "../main.js?v=faa92cd5";
-import { parseDailyHours } from "../plan.js?v=faa92cd5";
-import { versionFromUrl } from "../version.js?v=faa92cd5";
-import { countAssignments, elements, formatDay } from "./dom.js?v=faa92cd5";
-import { removeChoice, saveChoice, state } from "./store.js?v=faa92cd5";
-import { showToast } from "./toast.js?v=faa92cd5";
+import { formatHours, workload } from "../assignments.js?v=db222d8e";
+import { t } from "../i18n.js?v=db222d8e";
+import { clampFormWidth, DEFAULT_FORM_WIDTH, KEYBOARD_STEP } from "../layout.js?v=db222d8e";
+import { render } from "../main.js?v=db222d8e";
+import { parseDailyHours } from "../plan.js?v=db222d8e";
+import { versionFromUrl } from "../version.js?v=db222d8e";
+import { countAssignments, elements, formatDay } from "./dom.js?v=db222d8e";
+import { removeChoice, saveChoice, state } from "./store.js?v=db222d8e";
+import { showToast } from "./toast.js?v=db222d8e";
 
 export const VIEW_STORAGE_KEY = "homework-tracker.view";
 
