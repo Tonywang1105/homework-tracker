@@ -3,14 +3,14 @@
 // themselves are in src/i18n.js; the page's fixed words are marked with data-i18n, and placeholders, screen-reader
 // labels and tooltips with data-i18n-placeholder, data-i18n-aria and data-i18n-title.
 
-import { DATE_LOCALES, getLanguage, HTML_LANGS, pickLanguage, setLanguage, t } from "../i18n.js?v=79062824";
-import { render } from "../main.js?v=79062824";
-import { renderTypeLegend, renderWeekdayHeadings } from "./calendarView.js?v=79062824";
-import { setDateLocale } from "./dom.js?v=79062824";
-import { renderFormMode } from "./form.js?v=79062824";
-import { handleQuickAddInput } from "./quickAdd.js?v=79062824";
-import { renderShortcutList } from "./shortcuts.js?v=79062824";
-import { loadText, saveChoice } from "./store.js?v=79062824";
+import { DATE_LOCALES, getLanguage, HTML_LANGS, pickLanguage, setLanguage, t } from "../i18n.js?v=faa92cd5";
+import { render } from "../main.js?v=faa92cd5";
+import { renderTypeLegend, renderWeekdayHeadings } from "./calendarView.js?v=faa92cd5";
+import { setDateLocale } from "./dom.js?v=faa92cd5";
+import { renderFormMode } from "./form.js?v=faa92cd5";
+import { handleQuickAddInput } from "./quickAdd.js?v=faa92cd5";
+import { renderShortcutList } from "./shortcuts.js?v=faa92cd5";
+import { loadText, saveChoice } from "./store.js?v=faa92cd5";
 
 const LANGUAGE_KEY = "homework-tracker.language";
 const buttons = document.querySelectorAll(".language-button");

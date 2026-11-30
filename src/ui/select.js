@@ -2,13 +2,13 @@
 // once (for example after a Canvas import, which brings everything in as big). Every action has Undo, and then
 // select mode ends.
 
-import { changeAssignments, markManyDone, PRIORITY_LABELS, removeAssignmentsById } from "../assignments.js?v=79062824";
-import { t } from "../i18n.js?v=79062824";
-import { render } from "../main.js?v=79062824";
-import { countAssignments, elements } from "./dom.js?v=79062824";
-import { stopEditing } from "./form.js?v=79062824";
-import { state, updateAssignments } from "./store.js?v=79062824";
-import { showToast } from "./toast.js?v=79062824";
+import { changeAssignments, markManyDone, PRIORITY_LABELS, removeAssignmentsById } from "../assignments.js?v=faa92cd5";
+import { t } from "../i18n.js?v=faa92cd5";
+import { render } from "../main.js?v=faa92cd5";
+import { countAssignments, elements } from "./dom.js?v=faa92cd5";
+import { stopEditing } from "./form.js?v=faa92cd5";
+import { state, updateAssignments } from "./store.js?v=faa92cd5";
+import { showToast } from "./toast.js?v=faa92cd5";
 
 const select = {
   toggle: document.getElementById("select-toggle"),

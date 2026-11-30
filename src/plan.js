@@ -1,9 +1,9 @@
 // "When to start": using time estimates, the latest day to start each assignment so that no day needs
 // more than a daily limit of homework. No DOM, so it can be unit-tested with Node.
 
-import { toDueDate } from "./assignments.js?v=79062824";
-import { toDateKey } from "./calendar.js?v=79062824";
-import { sessionSeconds } from "./timer.js?v=79062824";
+import { toDueDate } from "./assignments.js?v=faa92cd5";
+import { toDateKey } from "./calendar.js?v=faa92cd5";
+import { sessionSeconds } from "./timer.js?v=faa92cd5";
 
 export const DEFAULT_DAILY_HOURS = 3;
 const MIN_DAILY_HOURS = 0.5;

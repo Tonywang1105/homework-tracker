@@ -1,11 +1,11 @@
 // Backing up the assignment list to a file and restoring it, so the list survives a cleared
 // browser and can move to another browser or device. No DOM, so it can be unit-tested with Node.
 
-import { validateAssignmentInput } from "./assignments.js?v=79062824";
-import { toDateKey } from "./calendar.js?v=79062824";
-import { t } from "./i18n.js?v=79062824";
-import { cleanLesson } from "./lessons.js?v=79062824";
-import { readSpentSeconds } from "./timer.js?v=79062824";
+import { validateAssignmentInput } from "./assignments.js?v=faa92cd5";
+import { toDateKey } from "./calendar.js?v=faa92cd5";
+import { t } from "./i18n.js?v=faa92cd5";
+import { cleanLesson } from "./lessons.js?v=faa92cd5";
+import { readSpentSeconds } from "./timer.js?v=faa92cd5";
 
 // Written into every backup, so restoring can tell our file from any other JSON file.
 const BACKUP_FORMAT = "homework-tracker-backup";

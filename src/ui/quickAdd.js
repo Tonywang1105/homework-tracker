@@ -8,12 +8,12 @@ import {
   PRIORITY_LABELS,
   toDueDate,
   validateAssignmentInput,
-} from "../assignments.js?v=79062824";
-import { t } from "../i18n.js?v=79062824";
-import { parseQuickAdd } from "../quickadd.js?v=79062824";
-import { elements, formatDay, timeFormatter } from "./dom.js?v=79062824";
-import { state, updateAssignments } from "./store.js?v=79062824";
-import { showToast } from "./toast.js?v=79062824";
+} from "../assignments.js?v=faa92cd5";
+import { t } from "../i18n.js?v=faa92cd5";
+import { parseQuickAdd } from "../quickadd.js?v=faa92cd5";
+import { elements, formatDay, timeFormatter } from "./dom.js?v=faa92cd5";
+import { state, updateAssignments } from "./store.js?v=faa92cd5";
+import { showToast } from "./toast.js?v=faa92cd5";
 
 
 /** What the line would add, as a short line under the box, updated as you type. */

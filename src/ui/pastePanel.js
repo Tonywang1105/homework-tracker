@@ -2,13 +2,13 @@
 // a preview of what it would add or update, and Add (with Undo). Each source supplies its reader and the key that
 // recognizes its assignments on a later paste; nothing leaves this device.
 
-import { createAssignment, validateAssignmentInput } from "../assignments.js?v=79062824";
-import { planGradescope, readGradescope } from "../gradescope.js?v=79062824";
-import { t } from "../i18n.js?v=79062824";
-import { planPrairieLearn, readPrairieLearn } from "../prairielearn.js?v=79062824";
-import { countAssignments, formatDay } from "./dom.js?v=79062824";
-import { state, updateAssignments } from "./store.js?v=79062824";
-import { showToast } from "./toast.js?v=79062824";
+import { createAssignment, validateAssignmentInput } from "../assignments.js?v=faa92cd5";
+import { planGradescope, readGradescope } from "../gradescope.js?v=faa92cd5";
+import { t } from "../i18n.js?v=faa92cd5";
+import { planPrairieLearn, readPrairieLearn } from "../prairielearn.js?v=faa92cd5";
+import { countAssignments, formatDay } from "./dom.js?v=faa92cd5";
+import { state, updateAssignments } from "./store.js?v=faa92cd5";
+import { showToast } from "./toast.js?v=faa92cd5";
 
 // Each source: its element id prefix, how to read and plan a paste, the field its key is saved in, its Where, and
 // the phrases that differ.

@@ -1,9 +1,9 @@
 // Page elements and small helpers for building the page: buttons, tags, notes, dates, downloads.
 
-import { dueSoon, toDueDate, workload } from "../assignments.js?v=79062824";
-import { removeExamples } from "../examples.js?v=79062824";
-import { tCount } from "../i18n.js?v=79062824";
-import { splitLinks } from "../links.js?v=79062824";
+import { dueSoon, toDueDate, workload } from "../assignments.js?v=faa92cd5";
+import { removeExamples } from "../examples.js?v=faa92cd5";
+import { tCount } from "../i18n.js?v=faa92cd5";
+import { splitLinks } from "../links.js?v=faa92cd5";
 
 export const elements = {
   form: document.getElementById("assignment-form"),

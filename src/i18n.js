@@ -17,9 +17,9 @@ const PHRASES = {
   "header.tagline": [
     "Everything due, soonest first, so big work never gets buried under small reminders, with your own notes.",
     "所有待办按截止时间排序，大作业不会被小提醒淹没，还能附上你自己的笔记。",
-    "Todo lo pendiente, lo más próximo primero, sin que los trabajos grandes se pierdan entre recordatorios pequeños, con tus propias notas.",
+    "Todo lo pendiente, lo más próximo primero, sin que lo grande se pierda entre recordatorios, con tus notas.",
   ],
-  "account.sign_in": ["Sign in to sync", "登录以同步", "Inicia sesión para sincronizar"],
+  "account.sign_in": ["Sign in to sync", "登录以同步", "Inicia sesión"],
   "account.hint": [
     "Same list on your laptop and phone. Without it, your list stays in this browser.",
     "电脑和手机上是同一份列表。不登录的话，列表只保存在这个浏览器里。",
@@ -42,7 +42,7 @@ const PHRASES = {
   "form.title_ph": ["e.g. MP2: Checkpoint 1", "例如：MP2: Checkpoint 1", "p. ej., MP2: Checkpoint 1"],
   "form.course": ["Course", "课程", "Curso"],
   "form.course_ph": ["e.g. CS 124", "例如：CS 124", "p. ej., CS 124"],
-  "form.due_date": ["Due date", "截止日期", "Fecha de entrega"],
+  "form.due_date": ["Due date", "截止日期", "Fecha"],
   "form.date_ph": ["yyyy/mm/dd", "年/月/日", "aaaa/mm/dd"],
   "form.time": ["Time", "时间", "Hora"],
   "form.size": ["Size", "大小", "Tamaño"],
